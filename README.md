@@ -80,7 +80,7 @@ Forgot step 1? Entries in `~/.claude/settings.json` whose command contains `PAWD
 
 ## Privacy
 
-- Everything stays on your computer. There is no telemetry and no PawDeck server.
+- There is no telemetry and no PawDeck server. Settings and history are stored on your computer. Emails go through the SMTP server you set, and agents and Ask Acai use Claude.
 - PawDeck never asks for, stores or reads your Claude password or credential files. It only runs `claude auth status`.
 - Email goes only through the SMTP server you configure. The SMTP password is encrypted with Windows DPAPI.
 - "Ask Acai" and custom pets run Claude Code with **your own account and use your quota**. Ask Acai can only read files; it has no tool for changing them.

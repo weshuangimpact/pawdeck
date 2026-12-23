@@ -80,7 +80,7 @@
 
 ## 隱私
 
-- 所有資料都留在你的電腦，沒有遙測，也沒有 PawDeck 伺服器。
+- 沒有遙測，也沒有 PawDeck 伺服器。設定與紀錄存在你的電腦；通知信經由你設定的 SMTP 寄出，agent 與「問阿財」會使用 Claude。
 - 不會要求、儲存或讀取你的 Claude 密碼與憑證檔，只執行 `claude auth status`。
 - Email 只經由你自己設定的 SMTP 寄出，SMTP 密碼以 Windows DPAPI 加密。
 - 「問阿財」與自訂造型會用**你自己的 Claude Code 帳號，並消耗你的用量**。問阿財只能讀檔，沒有修改檔案的工具。
