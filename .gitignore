@@ -1,0 +1,9 @@
+node_modules/
+out/
+release/
+_refs/
+_internal/
+*.log
+test-results/
+.env*
+resources/*.exe

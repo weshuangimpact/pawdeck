@@ -1,0 +1,49 @@
+{
+  "name": "pawdeck",
+  "productName": "PawDeck",
+  "version": "1.1.0",
+  "description": "在同一個視窗管理多個 Claude Code agent",
+  "author": "WesmartAI Co., Ltd.",
+  "license": "Apache-2.0",
+  "private": true,
+  "main": "./out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build": "node scripts/build_status.mjs && node scripts/notices.mjs --check && npm run typecheck && electron-vite build",
+    "dist": "npm run build && electron-builder --win nsis --publish never",
+    "test": "vitest run && node tests/timing.mjs",
+    "test:e2e": "node tests/e2e/run.mjs"
+  },
+  "dependencies": {
+    "marked": "^18.4.4",
+    "node-pty": "^1.1.0",
+    "nodemailer": "^11.1.0",
+    "sanitize-html": "^2.19.0"
+  },
+  "devDependencies": {
+    "@types/mailparser": "^3.9.0",
+    "@types/node": "^26.6.12",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/sanitize-html": "^2.16.2",
+    "@types/smtp-server": "^3.5.13",
+    "@vitejs/plugin-react": "^6.4.0",
+    "@xterm/addon-fit": "^0.11.0",
+    "@xterm/addon-unicode11": "^0.9.0",
+    "@xterm/addon-webgl": "^0.19.0",
+    "@xterm/xterm": "^6.0.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "electron-vite": "^6.0.0",
+    "mailparser": "^3.15.9",
+    "playwright": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "smtp-server": "^3.23.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}

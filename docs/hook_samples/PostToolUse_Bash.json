@@ -1,0 +1,30 @@
+{
+  "session_id": "00000000-0000-4000-8000-000000000001",
+  "transcript_path": "C:\\Users\\you\\.claude\\projects\\C--Users-you-projects-demo-a\\00000000-0000-4000-8000-000000000001.jsonl",
+  "cwd": "C:\\Users\\you\\projects\\demo-a",
+  "scratchpad_dir": "C:\\Users\\you\\AppData\\Local\\Temp\\claude\\scratchpad",
+  "prompt_id": "00000000-0000-4000-8000-000000000002",
+  "permission_mode": "default",
+  "effort": {
+    "level": "medium"
+  },
+  "model": "claude-haiku-5-5",
+  "context_window": {
+    "context_window_size": 1000000
+  },
+  "hook_event_name": "PostToolUse",
+  "tool_name": "Bash",
+  "tool_input": {
+    "command": "node -e \"setTimeout(()=>console.log(1234*2),5000)\"",
+    "description": "Run node script that prints 1234*2 after 5 seconds"
+  },
+  "tool_response": {
+    "stdout": "2468",
+    "stderr": "",
+    "interrupted": false,
+    "isImage": false,
+    "noOutputExpected": false
+  },
+  "tool_use_id": "toolu_EXAMPLE",
+  "duration_ms": 5000
+}
